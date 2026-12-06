@@ -1,17 +1,50 @@
+
 # Portable Emergency Communication Relay Network
 
 A portable embedded communication system designed to provide GPS location tracking and emergency messaging in environments without cellular or internet infrastructure.
 
-PECRN uses an STM32 field unit, LoRa wireless communication, an Arduino relay node, and a PC-based base station to reliably deliver GPS telemetry, system status, and emergency SOS messages.
+PECRN uses an STM32 field unit, LoRa wireless communication, an Arduino relay node, and a PC-based base station to deliver GPS telemetry, system status, and emergency SOS messages.
+
+The project also includes a custom two-layer Arduino UNO R4 WiFi shield designed in KiCad to integrate the relay node's communication, power distribution, voltage translation, and protection circuitry.
 
 ## Status
 
-- Milestone 1 Complete
-- Milestone 2 Complete
-- Milestone 3 Complete
-- Milestone 4 Complete
-- Milestone 5 Complete
-- Current Milestone: 6 - Portable Deployment and System Testing
+- Milestone 1 Complete - GPS Integration
+- Milestone 2 Complete - OLED Display Integration
+- Milestone 3 Complete - GPS and OLED Integration
+- Milestone 4 Complete - LoRa Communication and STM32 Field Unit
+- Milestone 5 Complete - Three-Node Reliable Relay Network
+- Milestone 6 Complete - Custom Relay Node PCB Design (Rev A)
+
+The three-node communication prototype has been functionally demonstrated using development boards and discrete hardware.
+
+The custom Rev A relay node PCB design, design verification, and manufacturing preparation have been completed.
+
+Physical PCB fabrication, hardware validation, battery-powered deployment, and enclosure development are reserved for future development.
+
+## Project Highlights
+
+| Category | Implementation |
+|---|---|
+| Field Microcontroller | STM32 NUCLEO-F446RE |
+| Relay Microcontroller | Arduino UNO R4 WiFi |
+| Wireless Communication | 915 MHz LoRa |
+| Communication Protocol | PECRN Protocol V1 |
+| Embedded Interfaces | UART, I2C, GPIO |
+| Reliability | Acknowledgements, retransmission, packet queue |
+| Emergency Messaging | SOS priority and GPS fallback |
+| Base Station | Python |
+| PCB Design | KiCad 10.0.6 |
+| PCB Architecture | Two-layer Arduino shield |
+| Power Protection | Resettable PTC fuse and Schottky diode |
+| Voltage Translation | TXU0202DCUR |
+| Development Status | Functional prototype and completed PCB design |
+
+## Custom Relay Node PCB - Rev A
+
+<img src="images/milestone6_pcb_3d_top.png" width="700">
+
+KiCad 3D rendering of the custom Arduino UNO R4 WiFi relay shield. Physical fabrication and validation remain pending.
 
 # Progress
 
@@ -40,6 +73,24 @@ PECRN uses an STM32 field unit, LoRa wireless communication, an Arduino relay no
 - [x] Emergency SOS messages
 - [x] GPS validation and last-known position
 - [x] PC-based base station
+- [x] Custom Arduino UNO R4 WiFi shield design
+- [x] KiCad electrical schematic
+- [x] 5V and 3.3V UART voltage translation design
+- [x] Battery power distribution design
+- [x] Overcurrent protection design
+- [x] Reverse-current protection design
+- [x] Component selection and footprint assignment
+- [x] Two-layer PCB routing
+- [x] Ground copper pour
+- [x] Electrical Rule Check (ERC)
+- [x] Design Rule Check (DRC)
+- [x] 3D PCB visualization
+- [x] Gerber and drill file generation
+- [x] BOM and CPL generation
+- [x] Manufacturing quotation and component placement review
+- [ ] Physical PCB fabrication and assembly
+- [ ] Custom PCB hardware validation
+- [ ] Custom STM32 field node PCB
 - [ ] Battery-powered deployment
 - [ ] Range and reliability testing
 - [ ] Portable enclosure
@@ -50,7 +101,9 @@ Build a portable emergency communication network capable of transmitting GPS coo
 
 The current prototype uses a GPS-enabled STM32 field node, an Arduino LoRa relay, and a PC-based base station.
 
-The system implements reliable packet delivery using acknowledgements, retransmission, packet buffering, duplicate detection, and emergency-message prioritization.
+The system implements acknowledgement-based packet delivery using retransmission, packet buffering, duplicate detection, and emergency-message prioritization.
+
+A custom relay node PCB was subsequently designed to consolidate the relay's discrete circuitry into an integrated Arduino-compatible shield.
 
 ## Documentation
 
@@ -88,13 +141,18 @@ Python PC Interface
 - [x] PC-based base station
 - [x] Reliable acknowledgement protocol
 - [x] Duplicate protection
+- [x] Custom relay node PCB design
+- [x] Battery power architecture design
+- [x] Circuit protection design
+- [x] Manufacturing file preparation
+- [ ] Custom PCB fabrication
 - [ ] Battery-powered field operation
 - [ ] Portable enclosure
 - [ ] Extended range testing
 
 ## Hardware
 
-### Current
+### Functional Prototype
 
 - Arduino UNO R4 WiFi
 - STM32 NUCLEO-F446RE
@@ -104,18 +162,37 @@ Python PC Interface
 - CP2102 USB-to-UART Adapter
 - PC / macOS Base Station
 
-### Future
+### Custom Relay PCB - Rev A Design
 
-- Battery Packs
-- Enclosures
+- Arduino UNO R4 WiFi shield
+- TXU0202DCUR voltage-level translator
+- SS14 Schottky diode
+- 750mA resettable PTC fuse
+- 100nF ceramic capacitors (3)
+- 10uF ceramic capacitor
+- 5-pin removable LoRa module connector
+- Battery input connector
+- External charging connector
+- External power switch connector
+- Arduino mating pin headers
+
+The custom relay PCB components represent the selected design BOM and have not yet been physically assembled.
+
+### Future Hardware
+
+- Protected 7.4V lithium battery packs
+- Compatible external battery chargers
+- External power switches
+- Custom STM32 field node PCB
+- Portable enclosures
 
 ## Repository Structure
 
 ```text
 /docs       — project plan, BOM, architecture, and notes
-/hardware   — wiring notes and diagrams
+/hardware   — hardware documentation, wiring, and diagrams
 /software   — embedded firmware and base station software
-/images     — project photos and screenshots
+/images     — project photos, screenshots, and PCB renderings
 ```
 
 ---
@@ -542,7 +619,7 @@ If a duplicate exists in the active queue, the Relay sends `RACK` again without 
 
 If the packet has already been delivered to the Base Station, the Relay also sends `RACK` again without forwarding the packet.
 
-This protects the system against duplicate delivery when an acknowledgement is lost.
+This protects the system against duplicate forwarding when a field-to-relay acknowledgement is lost.
 
 ---
 
@@ -789,7 +866,407 @@ Together, these four images demonstrate the physical prototype and successful ap
 
 Milestone 5 transforms PECRN from a point-to-point LoRa demonstration into a functional three-node emergency communication prototype.
 
-The system can now acquire real-world GPS data, display it locally, generate structured telemetry and emergency messages, reliably transfer those packets to an intermediate relay, buffer and forward them, detect duplicates, prioritize SOS traffic, and deliver the information to a PC-based Base Station.
+The system can now acquire real-world GPS data, display it locally, generate structured telemetry and emergency messages, transfer those packets to an intermediate relay using acknowledgement-based delivery, buffer and forward them, detect duplicates, prioritize SOS traffic, and deliver the information to a PC-based Base Station.
+
+---
+
+# Milestone 6 - Custom Relay Node PCB Design (Rev A)
+
+## Objective
+
+Design a custom Arduino UNO R4 WiFi shield to replace the breadboard-based relay circuitry with a compact, integrated printed circuit board.
+
+The custom PCB integrates LoRa communication, UART voltage translation, battery power distribution, protection circuitry, and external power connections while maintaining the intended interface compatibility with the existing PECRN relay firmware.
+
+The PCB was designed using KiCad 10.0.6 and prepared for professional fabrication and assembly.
+
+## Design Requirements
+
+- Compatibility with Arduino UNO R4 WiFi
+- Removable RYLR998 LoRa module
+- 5V and 3.3V UART logic compatibility
+- External 7.4V nominal battery input
+- External 8.4V charging connection
+- Overcurrent protection
+- Reverse-current protection
+- External power switch interface
+- Compact two-layer PCB architecture
+- Standard Arduino shield mounting geometry
+- Preparation for professional PCB fabrication and assembly
+
+## Electrical Schematic
+
+<img src="images/milestone6_pcb_schematic.png" width="900">
+
+The electrical schematic integrates the Arduino UNO R4 WiFi, RYLR998 LoRa module interface, voltage-level translator, power distribution circuitry, protection components, and power supply decoupling capacitors.
+
+The schematic separates the design into three primary functional areas:
+
+1. UART communication and voltage translation
+2. Battery power distribution and circuit protection
+3. Arduino and LoRa hardware interfaces
+
+## Component Selection
+
+| Reference | Component | Function |
+|---|---|---|
+| A1 | Arduino UNO R4 WiFi | Relay microcontroller |
+| U1 | TXU0202DCUR | UART voltage-level translation |
+| D1 | SS14 Schottky diode | Reverse-current protection |
+| F1 | 750mA resettable PTC fuse | Overcurrent protection |
+| C1 | 100nF ceramic capacitor | 5V supply decoupling |
+| C2 | 100nF ceramic capacitor | 3.3V supply decoupling |
+| C3 | 10uF ceramic capacitor | LoRa supply bulk decoupling |
+| C4 | 100nF ceramic capacitor | LoRa supply bypass capacitor |
+| J1 | 5-pin female header | Removable RYLR998 interface |
+| J2 | 2-pin charging connector | External charging connection |
+| J3 | 2-pin battery connector | 7.4V battery input |
+| J6 | 2-pin male header | External power switch |
+| H1-H4 | Male pin headers | Arduino shield connection |
+
+## UART Voltage-Level Translation
+
+The Arduino UNO R4 WiFi operates with 5V logic, while the RYLR998 LoRa module uses 3.3V logic.
+
+Directly connecting incompatible logic voltage domains can expose the receiving device to voltages outside its intended operating range.
+
+The TXU0202DCUR was selected to provide two fixed-direction voltage translation channels between the Arduino and RYLR998.
+
+```text
+Arduino UNO R4 WiFi                 RYLR998
+      5V Logic                     3.3V Logic
+
+D1 (TX) ───────► TXU0202 ───────► RXD
+
+D0 (RX) ◄─────── TXU0202 ◄─────── TXD
+```
+
+The translator provides opposite-direction channels suitable for UART transmission and reception without requiring an external direction-control signal.
+
+### TXU0202 Pin Mapping
+
+| Pin | Function | PCB Connection |
+|---|---|---|
+| 1 | B2 | LORA_TX |
+| 2 | GND | GND |
+| 3 | VCCA | 5V |
+| 4 | A2Y | UART_RX |
+| 5 | A1 | UART_TX |
+| 6 | OE | 3.3V |
+| 7 | VCCB | 3.3V |
+| 8 | B1Y | LORA_RX |
+
+Dedicated 100nF decoupling capacitors are included on both supply domains.
+
+Additional 10uF and 100nF capacitors provide local bulk and bypass decoupling near the LoRa module.
+
+## RYLR998 Hardware Interface
+
+The PCB uses a removable five-pin female header to connect the RYLR998 LoRa transceiver.
+
+| Pin | RYLR998 Signal | Connection |
+|---|---|---|
+| 1 | VDD | 3.3V |
+| 2 | NRST | Not connected |
+| 3 | RXD | Level-shifted Arduino TX |
+| 4 | TXD | Level-shifted Arduino RX |
+| 5 | GND | Ground |
+
+The removable module interface allows the LoRa transceiver to be installed or replaced without requiring PCB soldering or rework.
+
+## Power Distribution and Protection
+
+The custom PCB is designed to support an external protected two-cell lithium battery pack with a nominal voltage of 7.4V.
+
+The power architecture incorporates a resettable PTC fuse, an external power switch, and a Schottky diode before supplying the Arduino VIN input.
+
+```text
+External 7.4V Battery
+          │
+          ▼
+    J3 Battery Input
+          │
+          ▼
+    750mA PTC Fuse
+          │
+          ├──── External 8.4V Charging Port
+          │
+          ▼
+    External Power Switch
+          │
+          ▼
+    SS14 Schottky Diode
+          │
+          ▼
+      Arduino VIN
+          │
+          ▼
+ Arduino Power Regulation
+          │
+          ├──── 5V Logic Supply
+          │
+          └──── 3.3V LoRa Supply
+```
+
+### Overcurrent Protection
+
+A 750mA resettable PTC fuse is incorporated into the battery power path.
+
+The fuse is intended to limit sustained overcurrent conditions by increasing its resistance when its trip conditions are reached.
+
+Unlike a conventional single-use fuse, the PTC device can recover after the fault condition is removed and the device cools.
+
+The actual trip behavior, temperature dependence, and suitability for the complete load require physical validation.
+
+### Reverse-Current Protection
+
+An SS14 Schottky diode is placed between the external power switch and Arduino VIN.
+
+The diode is oriented to conduct from the switched battery supply toward Arduino VIN while limiting reverse current through that path.
+
+A Schottky diode was selected to reduce forward voltage loss compared with a conventional silicon rectifier.
+
+### External Power Switch
+
+A two-pin connector provides an interface for an external power switch.
+
+The switch controls the battery-to-Arduino power path while allowing the charging connector to remain connected to the battery circuit.
+
+### Battery Charging Interface
+
+The PCB includes a dedicated external charging connector intended for use with a compatible 8.4V two-cell lithium battery charger and protected battery pack.
+
+The charging connector does not implement an independent charging controller, cell balancing, or battery management system.
+
+Safe battery operation requires an appropriate protected battery pack, compatible charger, verified connector polarity, and validation of the complete charging and protection architecture.
+
+### Power Supply Decoupling
+
+The PCB incorporates four ceramic capacitors:
+
+| Reference | Capacitance | Application |
+|---|---|---|
+| C1 | 100nF | 5V translator supply |
+| C2 | 100nF | 3.3V translator supply |
+| C3 | 10uF | LoRa bulk supply decoupling |
+| C4 | 100nF | LoRa high-frequency bypass |
+
+These capacitors are intended to reduce local supply fluctuations and provide transient current support.
+
+The Arduino's onboard regulators provide the 5V and 3.3V supply rails.
+
+Available regulator current, voltage stability during LoRa transmission, and battery runtime remain subject to experimental validation.
+
+## PCB Layout
+
+<img src="images/milestone6_pcb_layout.png" width="900">
+
+The relay shield uses a two-layer PCB architecture with routed power and communication signals and a bottom-layer ground copper pour.
+
+The layout was developed around the physical dimensions and connector geometry of the Arduino UNO R4 WiFi.
+
+### PCB Specifications
+
+| Parameter | Specification |
+|---|---|
+| Project | PECRN Relay Node |
+| Revision | Rev A |
+| Design software | KiCad 10.0.6 |
+| PCB dimensions | 70.70 × 53.90 mm |
+| Copper layers | 2 |
+| PCB material | FR-4 (quoted) |
+| PCB thickness | 1.6 mm (quoted) |
+| Copper weight | 1 oz (quoted) |
+| Surface finish | Lead-free HASL (quoted) |
+| Track segments | 67 |
+| Vias | 4 |
+| Ground plane | Bottom copper pour |
+| Assembly placements | 15 |
+| Top-side placements | 11 |
+| Bottom-side placements | 4 |
+| Unique BOM items | 12 |
+| Mounting configuration | Arduino UNO R4 WiFi shield |
+
+### Layout Considerations
+
+- Wider copper traces for battery power distribution
+- Ground copper pour for current return paths
+- Short UART signal routing
+- Local power supply decoupling
+- Separation of power and communication circuitry
+- Arduino-compatible header positioning
+- Removable LoRa transceiver connection
+- Clearly labeled battery and charging polarity
+- External power switch interface
+- Mechanical mounting holes
+- Component placement and orientation review
+
+The layout places the battery input, charging connector, fuse, switch interface, and Schottky diode within the power distribution section.
+
+The voltage translator, LoRa connector, and associated decoupling capacitors are grouped within the communication interface section.
+
+## 3D PCB Visualization
+
+### Top View
+
+<img src="images/milestone6_pcb_3d_top.png" width="800">
+
+The top-side PCB design contains:
+
+- RYLR998 module interface
+- TXU0202 voltage-level translation circuitry
+- Power supply decoupling capacitors
+- Battery input connector
+- Charging connector
+- External power switch connector
+- Resettable PTC fuse footprint
+- Schottky diode
+- Component reference designators
+- Connector polarity markings
+
+### Bottom View
+
+<img src="images/milestone6_pcb_3d_bottom.png" width="800">
+
+The bottom-side visualization illustrates the PCB underside, through-hole connections, copper routing, mounting geometry, and Arduino header footprints.
+
+Four male pin headers are intended to be installed on the underside, allowing the custom shield to connect directly to the Arduino UNO R4 WiFi.
+
+| Header | Pins | Function |
+|---|---|---|
+| H1 | 10 | Digital and reference connections |
+| H2 | 8 | Digital pins D0-D7 |
+| H3 | 8 | Arduino power header |
+| H4 | 6 | Analog pins A0-A5 |
+
+The images are KiCad design renderings rather than photographs of manufactured hardware. Some selected components are not represented by 3D models.
+
+## Engineering Verification
+
+The Rev A design underwent schematic, PCB layout, connectivity, and manufacturing preparation checks.
+
+The verification process included:
+
+- Electrical Rule Check (ERC)
+- Design Rule Check (DRC)
+- Schematic-to-PCB connectivity review
+- Component footprint and land-pattern review
+- Power trace routing review
+- Ground copper pour review
+- Connector polarity review
+- Diode orientation review
+- Integrated circuit pin mapping review
+- Arduino shield mechanical geometry review
+- Manufacturing file generation
+- BOM and component placement consistency review
+
+### Reported Design Verification Results
+
+| Verification | Result |
+|---|---|
+| ERC errors | 0 |
+| ERC warnings | 0 |
+| DRC errors | 0 |
+| DRC warnings | 12 |
+| Unconnected pads | 0 |
+| Schematic-to-PCB consistency issues | 0 |
+| Component placements | 15 |
+| Physical hardware validation | Pending |
+
+The remaining DRC warnings are associated with footprint courtyard geometry and a modified fuse footprint. These items require consideration during final manufacturing review.
+
+Electrical Rule Check and Design Rule Check results do not independently establish functional performance, electrical safety, thermal suitability, or manufacturing readiness.
+
+Physical electrical performance, current consumption, mechanical fit, and battery operation have not yet been experimentally validated.
+
+## Manufacturing Preparation
+
+The custom PCB was prepared for fabrication and component assembly.
+
+The manufacturing package includes:
+
+- Gerber files
+- NC drill files
+- Bill of Materials (BOM)
+- Component Placement List (CPL)
+- Top-side assembly drawing
+- Bottom-side assembly drawing
+- Electrical Rule Check report
+- Design Rule Check report
+- Engineering verification documentation
+
+The PCB manufacturing package was submitted to JLCPCB's online engineering quotation and assembly configuration system.
+
+### Manufacturing Configuration
+
+| Parameter | Selected Configuration |
+|---|---|
+| Manufacturer | JLCPCB (quotation) |
+| PCB layers | 2 |
+| Material | FR-4 |
+| Thickness | 1.6 mm |
+| Copper weight | 1 oz |
+| PCB color | Green |
+| Silkscreen | White |
+| Surface finish | Lead-free HASL |
+| Assembly service | Standard PCBA |
+| Assembly sides | Top and bottom |
+| Component matching | 15 placements reviewed |
+| Fabrication status | Not ordered |
+
+The BOM and CPL files were uploaded and component matching was reviewed.
+
+The assembly placement review included:
+
+- TXU0202 pin 1 orientation
+- SS14 diode cathode orientation
+- Charging connector positioning
+- Battery connector positioning
+- LoRa module header alignment
+- Power switch header alignment
+- Bottom-side Arduino mating headers
+
+The design reached the quotation and manufacturing preparation stage. Fabrication and physical assembly were deferred.
+
+## Milestone 6 Results
+
+- [x] Custom Arduino UNO R4 WiFi shield schematic completed
+- [x] UART voltage translation circuit designed
+- [x] RYLR998 removable module interface designed
+- [x] Battery power distribution circuit designed
+- [x] Overcurrent protection incorporated
+- [x] Reverse-current protection incorporated
+- [x] External power switch interface incorporated
+- [x] External charging interface incorporated
+- [x] Power supply decoupling incorporated
+- [x] Component selection completed
+- [x] Component footprints assigned
+- [x] Two-layer PCB layout completed
+- [x] Ground copper pour completed
+- [x] 3D PCB visualization completed
+- [x] Electrical Rule Check performed
+- [x] Design Rule Check performed
+- [x] Gerber and drill files generated
+- [x] BOM and CPL generated
+- [x] Assembly drawings generated
+- [x] Manufacturing quotation obtained
+- [x] Component matching reviewed
+- [x] Assembly placement reviewed
+- [ ] PCB fabrication and assembly
+- [ ] Physical electrical validation
+- [ ] Mechanical fit validation
+- [ ] Battery-powered deployment
+- [ ] Environmental and reliability testing
+
+## Milestone 6 Outcome
+
+Milestone 6 extends the functional PECRN development-board prototype into a custom PCB design.
+
+The Rev A relay shield demonstrates electrical schematic capture, component selection, UART voltage translation, power distribution, circuit protection, PCB routing, design verification, and preparation for professional manufacturing.
+
+The design consolidates the relay circuitry into an integrated Arduino-compatible shield while retaining a removable LoRa module interface.
+
+The development-board-based three-node communication system remains the experimentally demonstrated prototype. The Rev A custom PCB represents the completed hardware design for a subsequent fabrication and validation stage.
 
 ---
 
@@ -835,36 +1312,165 @@ The system can now acquire real-world GPS data, display it locally, generate str
               └────────────────┘
 ```
 
+The custom Rev A shield is designed to replace the discrete relay node circuitry shown in the middle stage of the system architecture.
+
+The STM32 field node and PC-based base station retain their existing development-board configurations.
+
+---
+
+# Engineering Skills and Technologies
+
+## Electrical Engineering
+
+- Electrical schematic design
+- Circuit analysis
+- DC power distribution
+- Overcurrent protection
+- Diode-based reverse-current protection
+- Logic voltage compatibility
+- Voltage-level translation
+- Power supply decoupling
+- Component selection
+- Datasheet interpretation
+- Connector and pin mapping
+- Hardware interface design
+
+## PCB Engineering
+
+- KiCad schematic capture
+- Footprint selection and assignment
+- Two-layer PCB design
+- Copper trace routing
+- Ground plane implementation
+- Component placement
+- Mechanical interface design
+- Electrical Rule Check
+- Design Rule Check
+- Gerber and drill file generation
+- Bill of Materials preparation
+- Component Placement List preparation
+- Manufacturing quotation
+- Assembly orientation review
+
+## Embedded Systems
+
+- STM32 microcontroller integration
+- Arduino UNO R4 WiFi integration
+- UART communication
+- I2C communication
+- GPIO interfaces
+- Interrupt-driven UART reception
+- Software ring buffers
+- External interrupts
+- GPS data processing
+- OLED display integration
+
+## Communication Systems
+
+- LoRa wireless communication
+- Application-layer communication protocols
+- Packet identification
+- Acknowledgement-based communication
+- Automatic retransmission
+- Packet buffering
+- FIFO queue management
+- Duplicate packet detection
+- Emergency message prioritization
+- Three-node network architecture
+
+## Software and Tools
+
+- C
+- Arduino C/C++
+- Python
+- STM32CubeIDE
+- Arduino IDE
+- KiCad
+- Git
+- GitHub
+
 ---
 
 # Future Development
 
-With the reliable three-node relay network complete, the next development stage focuses on turning the prototype into a portable deployable system.
+The current PECRN development stage concludes with a functionally demonstrated three-node emergency communication prototype and a completed Rev A custom relay node PCB design.
 
-Planned work includes:
+Potential future development includes the following areas.
 
-- Battery-powered field operation
-- Battery-powered relay operation
-- Portable enclosures
-- Range testing
+## Custom Hardware
+
+- Rev A relay PCB fabrication and assembly
+- Electrical continuity and short-circuit testing
+- Power rail validation
+- Current consumption measurements
+- UART signal verification
+- LoRa communication testing on the custom PCB
+- Mechanical fit and connector validation
+- Custom STM32 field node PCB design
+- PCB revisions based on physical test results
+
+## Portable Deployment
+
+- Protected battery pack integration
+- Battery charging system validation
+- Battery runtime measurements
+- Portable enclosure development
+- Internal component mounting
+- Environmental protection
+
+## Communication Performance
+
+- Extended range testing
 - Packet delivery ratio measurements
-- Latency measurements
+- Communication latency measurements
 - RSSI/SNR characterization
 - Communication reliability testing
-- Failure/recovery testing
+- Failure and recovery testing
 - Extended outdoor testing
 
-Possible future expansion beyond the current prototype includes:
+## Network Expansion
 
 - Multiple relay nodes
 - Dynamic routing
 - Automatic route discovery
 - Larger emergency communication networks
 
-The current implementation intentionally uses a fixed:
+The current implementation intentionally uses a fixed network topology:
 
 ```text
 Field → Relay → Base
 ```
 
-topology. Dynamic multi-relay routing is not yet implemented.
+Dynamic multi-relay routing is not yet implemented.
+
+The current system is an engineering prototype and is not a certified or deployment-qualified emergency communication device.
+
+---
+
+# Project Summary
+
+The Portable Emergency Communication Relay Network demonstrates the development of an embedded wireless communication system from initial peripheral integration through system-level communication and custom PCB engineering.
+
+The project progressed through six major milestones:
+
+1. GPS integration and location tracking
+2. OLED display integration
+3. Combined GPS and OLED operation
+4. STM32 field unit and LoRa wireless communication
+5. Three-node acknowledgement-based relay network
+6. Custom Arduino relay node PCB design and engineering verification
+
+The functional prototype successfully demonstrates GPS telemetry, emergency SOS messaging, packet acknowledgements, retransmission, duplicate detection, relay buffering, and PC-based data reception.
+
+The custom Rev A relay PCB extends this work into electrical hardware design, integrating voltage translation, battery power distribution, circuit protection, component interfaces, and a two-layer PCB layout.
+
+The project establishes a foundation for future portable emergency communication hardware while demonstrating practical embedded systems integration, electrical engineering design, PCB development, system-level troubleshooting, and technical documentation.
+
+---
+
+# Author
+
+Andrew Lee
+
+Independent Electrical and Computer Engineering Project
+
