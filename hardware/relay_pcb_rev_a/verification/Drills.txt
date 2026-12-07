@@ -1,0 +1,26 @@
+Drill report for PECRN_Relay_Node.kicad_pcb
+Created on 2026-12-06T00:39:20
+
+Copper Layer Stackup:
+    =============================================================
+    L1 :  F.Cu                      front
+    L2 :  B.Cu                      back
+
+
+Drill file 'PECRN_Relay_Node-PTH.drl' contains
+    plated through holes:
+    =============================================================
+    T1  0.300mm  0.0118"  (4 holes))
+    T2  0.750mm  0.0295"  (2 holes))
+    T3  1.000mm  0.0394"  (9 holes))
+    T4  1.016mm  0.0400"  (47 holes))
+
+    Total plated holes count 62
+
+
+Drill file 'PECRN_Relay_Node-NPTH.drl' contains
+    unplated through holes:
+    =============================================================
+    T1  3.200mm  0.1260"  (4 holes))
+
+    Total unplated holes count 4

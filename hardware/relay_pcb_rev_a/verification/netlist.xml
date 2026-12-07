@@ -1,0 +1,758 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>/private/tmp/pecrn-dec6.QG6tS2/PECRN_Relay_Node.kicad_sch</source>
+    <date>2026-12-06T00:39:19</date>
+    <tool>Eeschema 10.0.6</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>PECRN_Relay_Node.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="A1">
+      <value>Arduino_Uno_R4_WiFi_Shield</value>
+      <footprint>arduino-library:Arduino_Uno_R4_WiFi_Shield</footprint>
+      <datasheet>https://docs.arduino.cc/hardware/uno-r4-wifi</datasheet>
+      <description>Shield for Arduino Uno R4 WiFi</description>
+      <fields>
+        <field name="Footprint">arduino-library:Arduino_Uno_R4_WiFi_Shield</field>
+        <field name="Datasheet">https://docs.arduino.cc/hardware/uno-r4-wifi</field>
+        <field name="Description">Shield for Arduino Uno R4 WiFi</field>
+      </fields>
+      <libsource lib="arduino-library" part="Arduino_Uno_R4_WiFi_Shield" description="Shield for Arduino Uno R4 WiFi"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="PECRN_Relay_Node.kicad_sch"/>
+      <property name="ki_keywords" value="Arduino MPU Shield"/>
+      <property name="ki_fp_filters" value="Arduino_Uno_R4_WiFi_Shield"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c470048a-69ef-4b5c-91c5-792702f5a946</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="D0"/>
+            <pin num="D1"/>
+            <pin num="SCL"/>
+            <pin num="SDA"/>
+            <pin num="A5"/>
+            <pin num="A4"/>
+            <pin num="A3"/>
+            <pin num="A2"/>
+            <pin num="A1"/>
+            <pin num="A0"/>
+            <pin num="AREF"/>
+            <pin num="BOOT"/>
+            <pin num="IORF"/>
+            <pin num="RST1"/>
+            <pin num="OFF"/>
+            <pin num="GND5"/>
+            <pin num="VBAT"/>
+            <pin num="VIN"/>
+            <pin num="5V1"/>
+            <pin num="3V3"/>
+            <pin num="GND1"/>
+            <pin num="GND2"/>
+            <pin num="GND3"/>
+            <pin num="D2"/>
+            <pin num="D3"/>
+            <pin num="D4"/>
+            <pin num="D5"/>
+            <pin num="D6"/>
+            <pin num="D7"/>
+            <pin num="D8"/>
+            <pin num="D9"/>
+            <pin num="D10"/>
+            <pin num="D11"/>
+            <pin num="D12"/>
+            <pin num="D13"/>
+            <pin num="MISO"/>
+            <pin num="MOSI"/>
+            <pin num="SCK"/>
+            <pin num="RST2"/>
+            <pin num="5V2"/>
+            <pin num="GND4"/>
+            <pin num="ESP1"/>
+            <pin num="ESP2"/>
+            <pin num="ESP3"/>
+            <pin num="ESP4"/>
+            <pin num="ESP5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C1">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="PECRN_Relay_Node.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1e2915c1-4e3d-4813-9710-bfba279dfa0c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C2">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="PECRN_Relay_Node.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>676cbef1-de12-49dc-8e18-06c36e32eb06</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C3">
+      <value>10uf</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="PECRN_Relay_Node.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0096754c-e7e9-4a31-a2c6-9732e48cec68</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C4">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="PECRN_Relay_Node.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>54174c9b-db05-4690-bd26-195bb54d1c43</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D1">
+      <value>SS14</value>
+      <footprint>Diode_SMD:D_SMA</footprint>
+      <description>Schottky diode</description>
+      <fields>
+        <field name="Footprint">Diode_SMD:D_SMA</field>
+        <field name="Datasheet"/>
+        <field name="Description">Schottky diode</field>
+      </fields>
+      <libsource lib="Device" part="D_Schottky" description="Schottky diode"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="PECRN_Relay_Node.kicad_sch"/>
+      <property name="ki_keywords" value="diode Schottky"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c55a9e03-9937-49bc-a16a-92cc735a2da7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="F1">
+      <value>750mA PTC</value>
+      <footprint>Fuse:Fuse_1812_4532Metric</footprint>
+      <description>Resettable fuse, polymeric positive temperature coefficient</description>
+      <fields>
+        <field name="Footprint">Fuse:Fuse_1812_4532Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resettable fuse, polymeric positive temperature coefficient</field>
+      </fields>
+      <libsource lib="Device" part="Polyfuse" description="Resettable fuse, polymeric positive temperature coefficient"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="PECRN_Relay_Node.kicad_sch"/>
+      <property name="ki_keywords" value="resettable fuse PTC PPTC polyfuse polyswitch"/>
+      <property name="ki_fp_filters" value="*polyfuse* *PTC*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d9e6680c-1533-4c51-8d16-9765800878e3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J1">
+      <value>Conn_01x05</value>
+      <footprint>Connector_PinSocket_2.54mm:PinSocket_1x05_P2.54mm_Vertical</footprint>
+      <description>Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <fields>
+        <field name="Footprint">Connector_PinSocket_2.54mm:PinSocket_1x05_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <libsource lib="Connector_Generic" part="Conn_01x05" description="Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="PECRN_Relay_Node.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6fc20f0d-b39c-4e02-aca2-0d86c71812f2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J2">
+      <value>CHARGE_PORT</value>
+      <footprint>Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical</footprint>
+      <description>Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <libsource lib="Connector_Generic" part="Conn_01x02" description="Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="PECRN_Relay_Node.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8c67db08-6573-40d5-93de-50c789485c57</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J3">
+      <value>BATTERY_INPUT</value>
+      <footprint>Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</footprint>
+      <description>Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <libsource lib="Connector_Generic" part="Conn_01x02" description="Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="PECRN_Relay_Node.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>83bbddc1-7660-4286-bd8e-db1683ed23a4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J6">
+      <value>Conn_01x02</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</footprint>
+      <description>Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <libsource lib="Connector_Generic" part="Conn_01x02" description="Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="PECRN_Relay_Node.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>dd10418f-3a54-4470-b660-80feb72bea1f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>TXU0202DCUR</value>
+      <footprint>footprints:SO8_DCU_TEX</footprint>
+      <datasheet>TXU0202DCUR</datasheet>
+      <fields>
+        <field name="Footprint">footprints:SO8_DCU_TEX</field>
+        <field name="Datasheet">TXU0202DCUR</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="TXU0202DCUR" part="TXU0202DCUR" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="PECRN_Relay_Node.kicad_sch"/>
+      <property name="ki_keywords" value="TXU0202DCUR"/>
+      <property name="ki_fp_filters" value="SO8_DCU_TEX SO8_DCU_TEX-M SO8_DCU_TEX-L"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>03721021-ee6a-47cb-a45e-505b94ae2b28</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="8"/>
+            <pin num="7"/>
+            <pin num="6"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="Connector_Generic" part="Conn_01x02">
+      <description>Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <footprints>
+        <fp>Connector*:*_1x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_01x02</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector_Generic" part="Conn_01x05">
+      <description>Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <footprints>
+        <fp>Connector*:*_1x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_01x05</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+        <pin num="3" name="Pin_3" type="passive"/>
+        <pin num="4" name="Pin_4" type="passive"/>
+        <pin num="5" name="Pin_5" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="C">
+      <description>Unpolarized capacitor</description>
+      <footprints>
+        <fp>C_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="D_Schottky">
+      <description>Schottky diode</description>
+      <footprints>
+        <fp>TO-???*</fp>
+        <fp>*_Diode_*</fp>
+        <fp>*SingleDiode*</fp>
+        <fp>D_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">D_Schottky</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Schottky diode</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="Polyfuse">
+      <description>Resettable fuse, polymeric positive temperature coefficient</description>
+      <footprints>
+        <fp>*polyfuse*</fp>
+        <fp>*PTC*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">F</field>
+        <field name="Value">Polyfuse</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Resettable fuse, polymeric positive temperature coefficient</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="TXU0202DCUR" part="TXU0202DCUR">
+      <docs>TXU0202DCUR</docs>
+      <footprints>
+        <fp>SO8_DCU_TEX</fp>
+        <fp>SO8_DCU_TEX-M</fp>
+        <fp>SO8_DCU_TEX-L</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TXU0202DCUR</field>
+        <field name="Footprint">SO8_DCU_TEX</field>
+        <field name="Datasheet">TXU0202DCUR</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="B2" type="input"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="VCCA" type="power_in"/>
+        <pin num="4" name="A2Y" type="output"/>
+        <pin num="5" name="A1" type="input"/>
+        <pin num="6" name="OE" type="input"/>
+        <pin num="7" name="VCCB" type="power_in"/>
+        <pin num="8" name="B1Y" type="output"/>
+      </pins>
+    </libpart>
+    <libpart lib="arduino-library" part="Arduino_Uno_R4_WiFi_Shield">
+      <description>Shield for Arduino Uno R4 WiFi</description>
+      <docs>https://docs.arduino.cc/hardware/uno-r4-wifi</docs>
+      <footprints>
+        <fp>Arduino_Uno_R4_WiFi_Shield</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">A</field>
+        <field name="Value">Arduino_Uno_R4_WiFi_Shield</field>
+        <field name="Footprint">PCM_arduino-library:Arduino_Uno_R4_WiFi_Shield</field>
+        <field name="Datasheet">https://docs.arduino.cc/hardware/uno-r4-wifi</field>
+        <field name="Description">Shield for Arduino Uno R4 WiFi</field>
+      </fields>
+      <pins>
+        <pin num="3V3" name="3.3V" type="power_out"/>
+        <pin num="5V1" name="5V" type="power_in"/>
+        <pin num="5V2" name="SPI_5V" type="power_in"/>
+        <pin num="A0" name="A0" type="bidirectional"/>
+        <pin num="A1" name="A1" type="bidirectional"/>
+        <pin num="A2" name="A2" type="bidirectional"/>
+        <pin num="A3" name="A3" type="bidirectional"/>
+        <pin num="A4" name="A4" type="bidirectional"/>
+        <pin num="A5" name="A5" type="bidirectional"/>
+        <pin num="AREF" name="AREF" type="input"/>
+        <pin num="BOOT" name="BOOT" type="input"/>
+        <pin num="D0" name="D0/RX" type="bidirectional"/>
+        <pin num="D1" name="D1/TX" type="bidirectional"/>
+        <pin num="D2" name="D2" type="bidirectional"/>
+        <pin num="D3" name="D3" type="bidirectional"/>
+        <pin num="D4" name="D4" type="bidirectional"/>
+        <pin num="D5" name="D5" type="bidirectional"/>
+        <pin num="D6" name="D6" type="bidirectional"/>
+        <pin num="D7" name="D7" type="bidirectional"/>
+        <pin num="D8" name="D8" type="bidirectional"/>
+        <pin num="D9" name="D9" type="bidirectional"/>
+        <pin num="D10" name="D10" type="bidirectional"/>
+        <pin num="D11" name="D11" type="bidirectional"/>
+        <pin num="D12" name="D12" type="bidirectional"/>
+        <pin num="D13" name="D13" type="bidirectional"/>
+        <pin num="ESP1" name="ESP_42" type="bidirectional"/>
+        <pin num="ESP2" name="ESP_41" type="bidirectional"/>
+        <pin num="ESP3" name="ESP_TX" type="bidirectional"/>
+        <pin num="ESP4" name="DWNLD" type="bidirectional"/>
+        <pin num="ESP5" name="ESP_RX" type="bidirectional"/>
+        <pin num="GND1" name="GND" type="power_in"/>
+        <pin num="GND2" name="GND" type="power_in"/>
+        <pin num="GND3" name="GND" type="power_in"/>
+        <pin num="GND4" name="SPI_GND" type="power_in"/>
+        <pin num="GND5" name="GND" type="power_in"/>
+        <pin num="IORF" name="IOREF" type="output"/>
+        <pin num="MISO" name="SPI_MISO" type="input"/>
+        <pin num="MOSI" name="SPI_MOSI" type="output"/>
+        <pin num="OFF" name="OFF" type="input"/>
+        <pin num="RST1" name="RESET" type="open_collector"/>
+        <pin num="RST2" name="SPI_RESET" type="open_collector"/>
+        <pin num="SCK" name="SPI_SCK" type="output"/>
+        <pin num="SCL" name="SCL" type="bidirectional"/>
+        <pin num="SDA" name="SDA" type="bidirectional"/>
+        <pin num="VBAT" name="VRTC" type="power_in"/>
+        <pin num="VIN" name="VIN" type="power_in"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="Connector_Generic">
+      <uri>${KICAD10_SYMBOL_DIR}/Connector_Generic.kicad_sym</uri>
+    </library>
+    <library logical="Device">
+      <uri>${KICAD10_SYMBOL_DIR}/Device.kicad_sym</uri>
+    </library>
+    <library logical="TXU0202DCUR">
+      <uri>${KIPRJMOD}/Libraries/ul_TXU0202DCUR/KiCADv6/2026-12-04_22-26-33.kicad_sym</uri>
+    </library>
+    <library logical="arduino-library">
+      <uri>${KIPRJMOD}/Libraries/arduino-kicad-library-master/symbols/arduino-library.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/3V3" class="Default">
+      <node ref="A1" pin="3V3" pinfunction="3.3V_3V3" pintype="power_out"/>
+      <node ref="C2" pin="1" pintype="passive"/>
+      <node ref="C3" pin="1" pintype="passive"/>
+      <node ref="C4" pin="1" pintype="passive"/>
+      <node ref="J1" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="U1" pin="6" pinfunction="OE_6" pintype="input"/>
+      <node ref="U1" pin="7" pinfunction="VCCB_7" pintype="power_in"/>
+    </net>
+    <net code="2" name="/5V" class="Default">
+      <node ref="A1" pin="5V1" pinfunction="5V_5V1" pintype="power_in"/>
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="U1" pin="3" pinfunction="VCCA_3" pintype="power_in"/>
+    </net>
+    <net code="3" name="/BAT+" class="Default">
+      <node ref="F1" pin="2" pintype="passive"/>
+      <node ref="J2" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="J6" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+    </net>
+    <net code="4" name="/BAT_RAW" class="Default">
+      <node ref="F1" pin="1" pintype="passive"/>
+      <node ref="J3" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+    </net>
+    <net code="5" name="/GND" class="Default">
+      <node ref="A1" pin="GND2" pinfunction="GND_GND2" pintype="power_in"/>
+      <node ref="A1" pin="GND4" pinfunction="SPI_GND_GND4" pintype="power_in"/>
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="C2" pin="2" pintype="passive"/>
+      <node ref="C3" pin="2" pintype="passive"/>
+      <node ref="C4" pin="2" pintype="passive"/>
+      <node ref="J1" pin="5" pinfunction="Pin_5_5" pintype="passive"/>
+      <node ref="J2" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="J3" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="GND_2" pintype="power_in"/>
+    </net>
+    <net code="6" name="/LORA_RX" class="Default">
+      <node ref="J1" pin="3" pinfunction="Pin_3_3" pintype="passive"/>
+      <node ref="U1" pin="8" pinfunction="B1Y_8" pintype="output"/>
+    </net>
+    <net code="7" name="/LORA_TX" class="Default">
+      <node ref="J1" pin="4" pinfunction="Pin_4_4" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="B2_1" pintype="input"/>
+    </net>
+    <net code="8" name="/SW_OUT" class="Default">
+      <node ref="D1" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="J6" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+    </net>
+    <net code="9" name="/UART_RX" class="Default">
+      <node ref="A1" pin="D0" pinfunction="D0/RX_D0" pintype="bidirectional"/>
+      <node ref="U1" pin="4" pinfunction="A2Y_4" pintype="output"/>
+    </net>
+    <net code="10" name="/UART_TX" class="Default">
+      <node ref="A1" pin="D1" pinfunction="D1/TX_D1" pintype="bidirectional"/>
+      <node ref="U1" pin="5" pinfunction="A1_5" pintype="input"/>
+    </net>
+    <net code="11" name="/VIN" class="Default">
+      <node ref="A1" pin="VIN" pinfunction="VIN_VIN" pintype="power_in"/>
+      <node ref="D1" pin="1" pinfunction="K_1" pintype="passive"/>
+    </net>
+    <net code="12" name="unconnected-(A1-DWNLD-PadESP4)" class="Default">
+      <node ref="A1" pin="ESP4" pinfunction="DWNLD_ESP4" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="13" name="unconnected-(A1-ESP_41-PadESP2)" class="Default">
+      <node ref="A1" pin="ESP2" pinfunction="ESP_41_ESP2" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="14" name="unconnected-(A1-ESP_42-PadESP1)" class="Default">
+      <node ref="A1" pin="ESP1" pinfunction="ESP_42_ESP1" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="15" name="unconnected-(A1-ESP_RX-PadESP5)" class="Default">
+      <node ref="A1" pin="ESP5" pinfunction="ESP_RX_ESP5" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="16" name="unconnected-(A1-ESP_TX-PadESP3)" class="Default">
+      <node ref="A1" pin="ESP3" pinfunction="ESP_TX_ESP3" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="17" name="unconnected-(A1-GND-PadGND1)" class="Default">
+      <node ref="A1" pin="GND1" pinfunction="GND_GND1" pintype="power_in+no_connect"/>
+    </net>
+    <net code="18" name="unconnected-(A1-GND-PadGND3)" class="Default">
+      <node ref="A1" pin="GND3" pinfunction="GND_GND3" pintype="power_in+no_connect"/>
+    </net>
+    <net code="19" name="unconnected-(A1-GND-PadGND5)" class="Default">
+      <node ref="A1" pin="GND5" pinfunction="GND_GND5" pintype="power_in+no_connect"/>
+    </net>
+    <net code="20" name="unconnected-(A1-IOREF-PadIORF)" class="Default">
+      <node ref="A1" pin="IORF" pinfunction="IOREF_IORF" pintype="output+no_connect"/>
+    </net>
+    <net code="21" name="unconnected-(A1-PadA0)" class="Default">
+      <node ref="A1" pin="A0" pinfunction="A0_A0" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="22" name="unconnected-(A1-PadA1)" class="Default">
+      <node ref="A1" pin="A1" pinfunction="A1_A1" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="23" name="unconnected-(A1-PadA2)" class="Default">
+      <node ref="A1" pin="A2" pinfunction="A2_A2" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="24" name="unconnected-(A1-PadA3)" class="Default">
+      <node ref="A1" pin="A3" pinfunction="A3_A3" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="25" name="unconnected-(A1-PadA4)" class="Default">
+      <node ref="A1" pin="A4" pinfunction="A4_A4" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="26" name="unconnected-(A1-PadA5)" class="Default">
+      <node ref="A1" pin="A5" pinfunction="A5_A5" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="27" name="unconnected-(A1-PadAREF)" class="Default">
+      <node ref="A1" pin="AREF" pinfunction="AREF_AREF" pintype="input+no_connect"/>
+    </net>
+    <net code="28" name="unconnected-(A1-PadBOOT)" class="Default">
+      <node ref="A1" pin="BOOT" pinfunction="BOOT_BOOT" pintype="input+no_connect"/>
+    </net>
+    <net code="29" name="unconnected-(A1-PadD2)" class="Default">
+      <node ref="A1" pin="D2" pinfunction="D2_D2" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="30" name="unconnected-(A1-PadD3)" class="Default">
+      <node ref="A1" pin="D3" pinfunction="D3_D3" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="31" name="unconnected-(A1-PadD4)" class="Default">
+      <node ref="A1" pin="D4" pinfunction="D4_D4" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="32" name="unconnected-(A1-PadD5)" class="Default">
+      <node ref="A1" pin="D5" pinfunction="D5_D5" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="33" name="unconnected-(A1-PadD6)" class="Default">
+      <node ref="A1" pin="D6" pinfunction="D6_D6" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="34" name="unconnected-(A1-PadD7)" class="Default">
+      <node ref="A1" pin="D7" pinfunction="D7_D7" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="35" name="unconnected-(A1-PadD8)" class="Default">
+      <node ref="A1" pin="D8" pinfunction="D8_D8" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="36" name="unconnected-(A1-PadD9)" class="Default">
+      <node ref="A1" pin="D9" pinfunction="D9_D9" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="37" name="unconnected-(A1-PadD10)" class="Default">
+      <node ref="A1" pin="D10" pinfunction="D10_D10" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="38" name="unconnected-(A1-PadD11)" class="Default">
+      <node ref="A1" pin="D11" pinfunction="D11_D11" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="39" name="unconnected-(A1-PadD12)" class="Default">
+      <node ref="A1" pin="D12" pinfunction="D12_D12" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="40" name="unconnected-(A1-PadD13)" class="Default">
+      <node ref="A1" pin="D13" pinfunction="D13_D13" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="41" name="unconnected-(A1-PadOFF)" class="Default">
+      <node ref="A1" pin="OFF" pinfunction="OFF_OFF" pintype="input+no_connect"/>
+    </net>
+    <net code="42" name="unconnected-(A1-PadSCL)" class="Default">
+      <node ref="A1" pin="SCL" pinfunction="SCL_SCL" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="43" name="unconnected-(A1-PadSDA)" class="Default">
+      <node ref="A1" pin="SDA" pinfunction="SDA_SDA" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="44" name="unconnected-(A1-RESET-PadRST1)" class="Default">
+      <node ref="A1" pin="RST1" pinfunction="RESET_RST1" pintype="open_collector+no_connect"/>
+    </net>
+    <net code="45" name="unconnected-(A1-SPI_5V-Pad5V2)" class="Default">
+      <node ref="A1" pin="5V2" pinfunction="SPI_5V_5V2" pintype="power_in+no_connect"/>
+    </net>
+    <net code="46" name="unconnected-(A1-SPI_MISO-PadMISO)" class="Default">
+      <node ref="A1" pin="MISO" pinfunction="SPI_MISO_MISO" pintype="input+no_connect"/>
+    </net>
+    <net code="47" name="unconnected-(A1-SPI_MOSI-PadMOSI)" class="Default">
+      <node ref="A1" pin="MOSI" pinfunction="SPI_MOSI_MOSI" pintype="output+no_connect"/>
+    </net>
+    <net code="48" name="unconnected-(A1-SPI_RESET-PadRST2)" class="Default">
+      <node ref="A1" pin="RST2" pinfunction="SPI_RESET_RST2" pintype="open_collector+no_connect"/>
+    </net>
+    <net code="49" name="unconnected-(A1-SPI_SCK-PadSCK)" class="Default">
+      <node ref="A1" pin="SCK" pinfunction="SPI_SCK_SCK" pintype="output+no_connect"/>
+    </net>
+    <net code="50" name="unconnected-(A1-VRTC-PadVBAT)" class="Default">
+      <node ref="A1" pin="VBAT" pinfunction="VRTC_VBAT" pintype="power_in+no_connect"/>
+    </net>
+    <net code="51" name="unconnected-(J1-Pin_2-Pad2)" class="Default">
+      <node ref="J1" pin="2" pinfunction="Pin_2_2" pintype="passive+no_connect"/>
+    </net>
+  </nets>
+</export>

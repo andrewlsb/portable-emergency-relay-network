@@ -1,0 +1,65 @@
+** Drc report for PECRN_Relay_Node.kicad_pcb **
+** Created on 2026-12-06T00:39:39 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 12 DRC violations **
+[pth_inside_courtyard]: PTH inside courtyard
+    Local override; warning
+    @(102.5000 mm, 63.0000 mm): PTH pad 1 [/GND] of J2
+    @(89.5090 mm, 88.8292 mm): Footprint A1
+[pth_inside_courtyard]: PTH inside courtyard
+    Local override; warning
+    @(104.5000 mm, 63.0000 mm): PTH pad 2 [/BAT+] of J2
+    @(89.5090 mm, 88.8292 mm): Footprint A1
+[pth_inside_courtyard]: PTH inside courtyard
+    Local override; warning
+    @(102.5000 mm, 74.5000 mm): PTH pad 1 [/GND] of J3
+    @(89.5090 mm, 88.8292 mm): Footprint A1
+[pth_inside_courtyard]: PTH inside courtyard
+    Local override; warning
+    @(105.0000 mm, 74.5000 mm): PTH pad 2 [/BAT_RAW] of J3
+    @(89.5090 mm, 88.8292 mm): Footprint A1
+[pth_inside_courtyard]: PTH inside courtyard
+    Local override; warning
+    @(122.7250 mm, 64.0000 mm): PTH pad 1 [/BAT+] of J6
+    @(89.5090 mm, 88.8292 mm): Footprint A1
+[pth_inside_courtyard]: PTH inside courtyard
+    Local override; warning
+    @(125.2650 mm, 64.0000 mm): PTH pad 2 [/SW_OUT] of J6
+    @(89.5090 mm, 88.8292 mm): Footprint A1
+[pth_inside_courtyard]: PTH inside courtyard
+    Local override; warning
+    @(132.9200 mm, 48.0000 mm): PTH pad 1 [/3V3] of J1
+    @(89.5090 mm, 88.8292 mm): Footprint A1
+[pth_inside_courtyard]: PTH inside courtyard
+    Local override; warning
+    @(135.4600 mm, 48.0000 mm): PTH pad 2 [unconnected-(J1-Pin_2-Pad2)] of J1
+    @(89.5090 mm, 88.8292 mm): Footprint A1
+[pth_inside_courtyard]: PTH inside courtyard
+    Local override; warning
+    @(138.0000 mm, 48.0000 mm): PTH pad 3 [/LORA_RX] of J1
+    @(89.5090 mm, 88.8292 mm): Footprint A1
+[pth_inside_courtyard]: PTH inside courtyard
+    Local override; warning
+    @(140.5400 mm, 48.0000 mm): PTH pad 4 [/LORA_TX] of J1
+    @(89.5090 mm, 88.8292 mm): Footprint A1
+[pth_inside_courtyard]: PTH inside courtyard
+    Local override; warning
+    @(143.0800 mm, 48.0000 mm): PTH pad 5 [/GND] of J1
+    @(89.5090 mm, 88.8292 mm): Footprint A1
+[lib_footprint_mismatch]: Footprint 'Fuse_1812_4532Metric' does not match copy in library 'Fuse'
+    Local override; warning
+    @(115.5000 mm, 75.0000 mm): Footprint F1
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

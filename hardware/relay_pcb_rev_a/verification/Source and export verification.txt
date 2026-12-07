@@ -1,0 +1,10 @@
+85b67c16f8a53929b0f3d73d30f87345adb7b260520fbb538fd46049c4290b81  PECRN_Relay_Node.kicad_pcb
+ff7f7ea99916a0c8b0ece5aef906a4262fc054dbacce7f6d2d9133f6f1e92084  PECRN_Relay_Node.kicad_sch
+660ed0aaf53ba499b0656b28ff7501eade71d82688afff2fd360c217237fa5e3  PECRN_Relay_Node.kicad_pro
+1236339c36a3fe35eb26d1313f0c245396b760ccbaa8a6c275e2c6bb5a48e696  PECRN_Relay_Node.kicad_prl
+PECRN_Relay_Node-F_Cu.gtl checked-zone and saved-zone Gerber streams match except timestamps.
+PECRN_Relay_Node-B_Cu.gbl checked-zone and saved-zone Gerber streams match except timestamps.
+Nine Gerber job entries present with valid end records. PTH and NPTH hit counts match 62 and 4.
+All 32 inferred underside header pin coordinates match the exported Excellon hit positions at 0.001 mm precision.
+15 unique BOM/CPL designators match; 11 top and 4 bottom, no A1 assembly placement.
+Original PCB, schematic and project settings compared byte-for-byte with design snapshot. PRL hash identifies original editor preferences only.
