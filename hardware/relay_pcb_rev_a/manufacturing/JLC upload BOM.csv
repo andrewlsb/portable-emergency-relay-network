@@ -1,0 +1,16 @@
+Comment,Designator,Footprint,JLCPCB Part #
+100 nF 50 V X7R 10% 0805,C1,Capacitor_SMD:C_0805_2012Metric,C49678
+100 nF 50 V X7R 10% 0805,C2,Capacitor_SMD:C_0805_2012Metric,C49678
+10 uF 25 V X5R 10% 0805,C3,Capacitor_SMD:C_0805_2012Metric,C15850
+100 nF 50 V X7R 10% 0805,C4,Capacitor_SMD:C_0805_2012Metric,C49678
+Schottky 1 A 40 V SMA,D1,Diode_SMD:D_SMA,C2480
+PTC 750 mA 33 V,F1,Fuse:Fuse_1812_4532Metric,C151170
+Underside 1x10 male 2.54 mm,H1,arduino-library:Arduino_Uno_R4_WiFi_Shield (1x10),C7501267
+Underside 1x8 male 2.54 mm,H2,arduino-library:Arduino_Uno_R4_WiFi_Shield (1x8),C7501266
+Underside 1x8 male 2.54 mm,H3,arduino-library:Arduino_Uno_R4_WiFi_Shield (1x8),C7501266
+Underside 1x6 male 2.54 mm,H4,arduino-library:Arduino_Uno_R4_WiFi_Shield (1x6),C7501264
+Vertical 1x5 socket 2.54 mm,J1,Connector_PinSocket_2.54mm:PinSocket_1x05_P2.54mm_Vertical,C50950
+Charger PH 2-pin 2 mm,J2,Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical,C131337
+Battery XH 2-pin 2.5 mm,J3,Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,C158012
+Switch 1x2 male 2.54 mm,J6,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,C7501260
+Opposite-direction UART translator,U1,footprints:SO8_DCU_TEX,C5186957
